@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://therevivefitness.cc.cd/sitemap.xml
